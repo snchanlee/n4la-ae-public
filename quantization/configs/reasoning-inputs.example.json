@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "task": "math500",
+  "dataset_revision": "EXPLICIT_REVISION_OR_UNKNOWN",
+  "split": "test",
+  "prompt_source": "ARCHIVED_PROMPT_GENERATOR_OR_JOURNAL",
+  "sources": [
+    {
+      "path": "PATH/TO/worker_0.jsonl",
+      "sha256": "REPLACE_WITH_64_HEX_SHA256_DIGEST"
+    },
+    {
+      "path": "PATH/TO/worker_1.jsonl",
+      "sha256": "REPLACE_WITH_64_HEX_SHA256_DIGEST"
+    }
+  ],
+  "paired_sources": []
+}

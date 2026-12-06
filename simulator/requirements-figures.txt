@@ -1,0 +1,3 @@
+# Optional; needed only for report figure generation.
+numpy==2.0.1
+matplotlib==3.10.5

@@ -1,0 +1,2 @@
+# Keep evaluation inputs and manifests byte-identical in every checkout.
+* -text

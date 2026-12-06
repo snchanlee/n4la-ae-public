@@ -1,0 +1,16 @@
+# Observed reference environment (nipa-kor); use a CUDA-matched PyTorch wheel.
+torch==2.13.0
+transformers==5.17.0
+accelerate==1.13.0
+datasets==4.8.4
+lm_eval==0.4.13
+safetensors==0.8.0
+numpy==2.3.5
+triton==3.7.1
+sqlitedict==2.1.0
+
+# Platform-dependent requirements, install/build against the selected PyTorch/CUDA:
+#   mamba-ssm==2.3.2.post1
+#   causal-conv1d==1.6.2.post1
+# The CUDA-enabled PyTorch distribution is platform-specific; confirm availability
+# of the recorded version and compatible wheel for the target host before install.

@@ -1,0 +1,522 @@
+{
+  "schema": 1,
+  "provenance": "verified six-model archived native implementation; current 122B/120B PPL execution reference",
+  "files": [
+    {
+      "path": "large_spr_seed11_20261004/code/qwen122_pruner_fused_hessian.py",
+      "archived_sha256": "10cc1acf95296cfda5e5cbe245b6d2eef492c8e3fd977abd93a32e0e925be3be",
+      "packaged_sha256": "10cc1acf95296cfda5e5cbe245b6d2eef492c8e3fd977abd93a32e0e925be3be",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "scripts/large_spr_fused_bfp8.py",
+      "archived_sha256": "32a57d07542b4111d5697f5046c5cae32683366bbeb14c17b0d77a48d889ddbf",
+      "packaged_sha256": "32a57d07542b4111d5697f5046c5cae32683366bbeb14c17b0d77a48d889ddbf",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "scripts/large_spr_nemo_dequant_guard.py",
+      "archived_sha256": "f4b1b58ba39ddbdd95ff38221afc4e0373d74533ab9b4e77e2eee9690951065e",
+      "packaged_sha256": "f4b1b58ba39ddbdd95ff38221afc4e0373d74533ab9b4e77e2eee9690951065e",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "scripts/large_spr_nemo_remote_dense.py",
+      "archived_sha256": "68d1c07b7f6f140a186d6af853e0b475810b10d43e7298bf7aa6ac0a37fa72aa",
+      "packaged_sha256": "ee249be863b13273268e889933c39396f1cea2df0a176dfdf648028fb7c5caa4",
+      "change": "portable import/path/provenance wiring and explicit accuracy opt-in; arithmetic kernels unchanged"
+    },
+    {
+      "path": "scripts/nemotron3_super_120b_run_spr_fast_sweep_generation.py",
+      "archived_sha256": "4f1eda248d7a6104a5f45d8559da858726114f4ec6b2a3e1b293ee0e472e9e02",
+      "packaged_sha256": "195d29d166d14224eeb39ba0b4d1b0fd9d337ee677234733819d66fd4a59fea3",
+      "change": "portable import/path/provenance wiring and explicit accuracy opt-in; arithmetic kernels unchanged"
+    },
+    {
+      "path": "scripts/qwen35_122b_a10b_run_spr_fast_sweep_generation.py",
+      "archived_sha256": "839a02324c72beb8e0fab860439335fcd3586e3b977353eefb7c8ab616218348",
+      "packaged_sha256": "0e9fb62ac60ab7c3acd0c9ee2122e5b6879301505b3b8c59be2e4fa6e2a001c6",
+      "change": "portable import/path/provenance wiring and explicit accuracy opt-in; arithmetic kernels unchanged"
+    },
+    {
+      "path": "scripts/reviewer_spr_worker.py",
+      "archived_sha256": "d087af08ffe19a7d909c5a4ed2ed74308d1b513b5b7a1a44412685bbd594ed36",
+      "packaged_sha256": "d087af08ffe19a7d909c5a4ed2ed74308d1b513b5b7a1a44412685bbd594ed36",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "scripts/run_spr_qualified_ppl.py",
+      "archived_sha256": "8d21588e9bab26e7fc8c760015cdd2a475651cfb69abdfc403a933144264b6a9",
+      "packaged_sha256": "314bf9a758b5904b83f363de3855d3d18711316f33d0df4a7bde2455443f493b",
+      "change": "portable import/path/provenance wiring and explicit accuracy opt-in; arithmetic kernels unchanged"
+    },
+    {
+      "path": "scripts/spr_diagonal_swap_kernel.py",
+      "archived_sha256": "578f30ce740f535d71e5959a45507e09d55950d4ea54c6f79529d5aed27dc71f",
+      "packaged_sha256": "578f30ce740f535d71e5959a45507e09d55950d4ea54c6f79529d5aed27dc71f",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "scripts/spr_hoss_kernel.py",
+      "archived_sha256": "a11d2486765eb9ecaa8beb7a0c095528ef0bdbdce56a9cda700beb205b3cfbc0",
+      "packaged_sha256": "a11d2486765eb9ecaa8beb7a0c095528ef0bdbdce56a9cda700beb205b3cfbc0",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "scripts/spr_qwen_export_acceleration.py",
+      "archived_sha256": "c131cc44f2dc5f725fde899296b1d050a0392a0b934a2c35c1e023ac5ab54525",
+      "packaged_sha256": "c131cc44f2dc5f725fde899296b1d050a0392a0b934a2c35c1e023ac5ab54525",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "scripts/spr_qwen_single_gpu_memory.py",
+      "archived_sha256": "5e656ce2b52cb84b61a94a540dd2a179c3753e532bbb33995f2ec4b6e98fb432",
+      "packaged_sha256": "5e656ce2b52cb84b61a94a540dd2a179c3753e532bbb33995f2ec4b6e98fb432",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "scripts/spr_refresh_liveness.py",
+      "archived_sha256": "a0a7a71e8c56a86f06aaaf047a1c6e0c4590017a80718b4a3585a727f7482444",
+      "packaged_sha256": "a0a7a71e8c56a86f06aaaf047a1c6e0c4590017a80718b4a3585a727f7482444",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "scripts/spr_scr_axis_kernel.py",
+      "archived_sha256": "c86e0931ec00bfb6a5c182421e43cee118845110d33eef4ac3ad287fc5e594e9",
+      "packaged_sha256": "c86e0931ec00bfb6a5c182421e43cee118845110d33eef4ac3ad287fc5e594e9",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "scripts/spr_scr_graph.py",
+      "archived_sha256": "a18c5183ccf4b8bd9ad412fd1839458023fa3571fc7bac79eadf511cf3a6df32",
+      "packaged_sha256": "a18c5183ccf4b8bd9ad412fd1839458023fa3571fc7bac79eadf511cf3a6df32",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "scripts/spr_single_gpu_acceleration.py",
+      "archived_sha256": "8c84f74aaaad35832fe1378f19360581ce057ec20b6af12e3e537033df9bbe94",
+      "packaged_sha256": "1c6d417dec42393bf7d674dd6db68b1511a7ff3ad684b57969e281beb6947bc6",
+      "change": "remote NVIDIA identity guard accepts pinned local-snapshot import namespace and checks exact model class; replay arithmetic, caching and pruning recipe unchanged"
+    },
+    {
+      "path": "sms/__init__.py",
+      "archived_sha256": "5b84fce8c764c1d1afd90ac63e56fef8278e46d44961e0daf4b3862639b4bc82",
+      "packaged_sha256": "5b84fce8c764c1d1afd90ac63e56fef8278e46d44961e0daf4b3862639b4bc82",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/analyze.py",
+      "archived_sha256": "f2e8c14dd157a96b29c300d2c71ebfdcbc33730f0327a2388326a005e15dd06a",
+      "packaged_sha256": "f2e8c14dd157a96b29c300d2c71ebfdcbc33730f0327a2388326a005e15dd06a",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/bfp_triton.py",
+      "archived_sha256": "f5ad996bc94915921d0b03599f27367a365f01de43ad1df3a0aa35c4a9e9de2b",
+      "packaged_sha256": "f5ad996bc94915921d0b03599f27367a365f01de43ad1df3a0aa35c4a9e9de2b",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/eval_resume.py",
+      "archived_sha256": "ef9574132825ec176fa28bc328f9cf3caad51c055f0b20e6c269e8d677607506",
+      "packaged_sha256": "ef9574132825ec176fa28bc328f9cf3caad51c055f0b20e6c269e8d677607506",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/evaluator.py",
+      "archived_sha256": "7ae568016d45f548bf1bb3667e6b6fcf3b90cc46f4538727294a37af6c47c05d",
+      "packaged_sha256": "7ae568016d45f548bf1bb3667e6b6fcf3b90cc46f4538727294a37af6c47c05d",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/nemotron_generation.py",
+      "archived_sha256": "a79815ed2d8ecdb61f3bb0d3166a4a8ffd33eb81e2b314ebf86a16a54460cdbc",
+      "packaged_sha256": "a79815ed2d8ecdb61f3bb0d3166a4a8ffd33eb81e2b314ebf86a16a54460cdbc",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/pruner.py",
+      "archived_sha256": "0f92ed7063a9e64e5216025209522f81778441bb77612e57eb943897a3c96f8a",
+      "packaged_sha256": "0f92ed7063a9e64e5216025209522f81778441bb77612e57eb943897a3c96f8a",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/quantization/__init__.py",
+      "archived_sha256": "811cf22587be9de94b4302039fcb98db579baeb9f64ac9cda0e12458dc55e59c",
+      "packaged_sha256": "811cf22587be9de94b4302039fcb98db579baeb9f64ac9cda0e12458dc55e59c",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/quantization/common.py",
+      "archived_sha256": "cf40ccb1c5142f99d2f94583efccf4e6d1ffb785b7b620eeb6d2ca56ef8acf7c",
+      "packaged_sha256": "cf40ccb1c5142f99d2f94583efccf4e6d1ffb785b7b620eeb6d2ca56ef8acf7c",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/quantization/gptq.py",
+      "archived_sha256": "654c90aac15c6b2e1a9a5a7d8939af7e7f5440a65e7456825679017df8c714ec",
+      "packaged_sha256": "654c90aac15c6b2e1a9a5a7d8939af7e7f5440a65e7456825679017df8c714ec",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/quantization/omniquant.py",
+      "archived_sha256": "17856c96f7208788e091eb763eb8769e956a8b9d615f6947eda432daaa10e836",
+      "packaged_sha256": "17856c96f7208788e091eb763eb8769e956a8b9d615f6947eda432daaa10e836",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/quantization/rtn.py",
+      "archived_sha256": "e0456370b7f41e78002af7969aa3d358b10e13255dd5bffcecf80c7156e27915",
+      "packaged_sha256": "e0456370b7f41e78002af7969aa3d358b10e13255dd5bffcecf80c7156e27915",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/quantizer.py",
+      "archived_sha256": "e1d04d2b1626a578f8c4bd3f48e93c1f6450696e9e44101e177d6030c713d2d5",
+      "packaged_sha256": "e1d04d2b1626a578f8c4bd3f48e93c1f6450696e9e44101e177d6030c713d2d5",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/reasoning.py",
+      "archived_sha256": "eca9011b527d3d820356066631aeeaa8e236d3750be41ea1aef9b990c9807cb3",
+      "packaged_sha256": "eca9011b527d3d820356066631aeeaa8e236d3750be41ea1aef9b990c9807cb3",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/reasoning_tasks/__init__.py",
+      "archived_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "packaged_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/reasoning_tasks/accelerator.py",
+      "archived_sha256": "bdd5907fdc0aa209fdd1d390d2916dee219b076283eadf4347af0aa32d863d1d",
+      "packaged_sha256": "bdd5907fdc0aa209fdd1d390d2916dee219b076283eadf4347af0aa32d863d1d",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/reasoning_tasks/aime24_deepseek.py",
+      "archived_sha256": "10c2835ed85c2d1a42e675beb04c2ff27aea1c8bf82d69e908d2d40af77dfb70",
+      "packaged_sha256": "10c2835ed85c2d1a42e675beb04c2ff27aea1c8bf82d69e908d2d40af77dfb70",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/reasoning_tasks/boxed.py",
+      "archived_sha256": "ca1d36ff0ffdea69f3525821906640c2307c31158f62a1ba8d13417f64c64293",
+      "packaged_sha256": "ca1d36ff0ffdea69f3525821906640c2307c31158f62a1ba8d13417f64c64293",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/reasoning_tasks/configs/aime24_deepseek/aime24_deepseek_r1_hf_v1.yaml",
+      "archived_sha256": "42b68d50aa53d65cead2a33be833f07f4ecaf21d35674925bbb12f9dd7796031",
+      "packaged_sha256": "42b68d50aa53d65cead2a33be833f07f4ecaf21d35674925bbb12f9dd7796031",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/reasoning_tasks/configs/aime24_deepseek/utils.py",
+      "archived_sha256": "e76a6d5b17692a330f527a72f1cfea4e28a7275ef71ad930ae66b5bcab8b9941",
+      "packaged_sha256": "e76a6d5b17692a330f527a72f1cfea4e28a7275ef71ad930ae66b5bcab8b9941",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/reasoning_tasks/configs/gpqa_deepseek/gpqa_diamond_deepseek_r1_v1_shard_0.yaml",
+      "archived_sha256": "b2c1abb44177a7e3ff5ace8cc7d34931511b79d41ec224360c00024bded7edc7",
+      "packaged_sha256": "b2c1abb44177a7e3ff5ace8cc7d34931511b79d41ec224360c00024bded7edc7",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/reasoning_tasks/configs/gpqa_deepseek/gpqa_diamond_deepseek_r1_v1_shard_0_part_0.yaml",
+      "archived_sha256": "5d5477e063e1ce307e28e31fb797ec07cab40eaf944fc3daca64c1bc23bc4a7a",
+      "packaged_sha256": "5d5477e063e1ce307e28e31fb797ec07cab40eaf944fc3daca64c1bc23bc4a7a",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/reasoning_tasks/configs/gpqa_deepseek/gpqa_diamond_deepseek_r1_v1_shard_0_part_1.yaml",
+      "archived_sha256": "15479ade886153a795eb8a36b6c0fb65c0aa49df40c62fa78dba6bb4ee31eced",
+      "packaged_sha256": "15479ade886153a795eb8a36b6c0fb65c0aa49df40c62fa78dba6bb4ee31eced",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/reasoning_tasks/configs/gpqa_deepseek/gpqa_diamond_deepseek_r1_v1_shard_1.yaml",
+      "archived_sha256": "8a360db8ea08158366b3339969c056e73561460e5b60498cd76dfe0453c19615",
+      "packaged_sha256": "8a360db8ea08158366b3339969c056e73561460e5b60498cd76dfe0453c19615",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/reasoning_tasks/configs/gpqa_deepseek/gpqa_diamond_deepseek_r1_v1_shard_1_part_0.yaml",
+      "archived_sha256": "3e91bbb2c0ce31095e3c9fd4ec6b00328f9ea28f75ccd16e15de9add5a870471",
+      "packaged_sha256": "3e91bbb2c0ce31095e3c9fd4ec6b00328f9ea28f75ccd16e15de9add5a870471",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/reasoning_tasks/configs/gpqa_deepseek/gpqa_diamond_deepseek_r1_v1_shard_1_part_1.yaml",
+      "archived_sha256": "92dbe88ec66c87039977c535f82c4c716e71af26e1c079d5b26e24bd6376a875",
+      "packaged_sha256": "92dbe88ec66c87039977c535f82c4c716e71af26e1c079d5b26e24bd6376a875",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/reasoning_tasks/configs/gpqa_deepseek/utils.py",
+      "archived_sha256": "281489d02ab6748c8c4909c55d6cd2e4d61893b6f9f42ee7617e96408491f37a",
+      "packaged_sha256": "281489d02ab6748c8c4909c55d6cd2e4d61893b6f9f42ee7617e96408491f37a",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/reasoning_tasks/configs/gsm8k_deepseek/gsm8k_deepseek_r1_hf_v1.yaml",
+      "archived_sha256": "5811aa3fded81af5141f9ad82d62519cb062f16045b01ea323ad65b798c26a06",
+      "packaged_sha256": "5811aa3fded81af5141f9ad82d62519cb062f16045b01ea323ad65b798c26a06",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/reasoning_tasks/configs/gsm8k_deepseek/utils.py",
+      "archived_sha256": "3b6f7f33e94a301a00165f1ea6d63c458727e8646c16921fe893936c8b214ba9",
+      "packaged_sha256": "3b6f7f33e94a301a00165f1ea6d63c458727e8646c16921fe893936c8b214ba9",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/reasoning_tasks/configs/humaneval_32/humaneval_32_shard_0.yaml",
+      "archived_sha256": "35a0986c795d73c22f982e4a4e0a6d6cd7936bf7e36f667e87eff87c16accb7a",
+      "packaged_sha256": "35a0986c795d73c22f982e4a4e0a6d6cd7936bf7e36f667e87eff87c16accb7a",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/reasoning_tasks/configs/humaneval_32/humaneval_32_shard_1.yaml",
+      "archived_sha256": "1b06293050c1142a2665c79a30135f6ef3a50e8960669b284fca3678e451de62",
+      "packaged_sha256": "1b06293050c1142a2665c79a30135f6ef3a50e8960669b284fca3678e451de62",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/reasoning_tasks/configs/humaneval_32/utils.py",
+      "archived_sha256": "37e48a624ae58a6aed98ea4374021000ebf9858f66ab285be812a33da333d5e1",
+      "packaged_sha256": "37e48a624ae58a6aed98ea4374021000ebf9858f66ab285be812a33da333d5e1",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/reasoning_tasks/configs/humaneval_8/humaneval_8_instruct.yaml",
+      "archived_sha256": "43d3d6af2ad5f399d17f2363c9e02b468f8aa73aa2b2352f7a31791feb34e61a",
+      "packaged_sha256": "43d3d6af2ad5f399d17f2363c9e02b468f8aa73aa2b2352f7a31791feb34e61a",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/reasoning_tasks/configs/humaneval_8/utils.py",
+      "archived_sha256": "346350340b0abfdaf65b609ba87bb93ef6e61f9f24e7c4976568432f2a4621b9",
+      "packaged_sha256": "346350340b0abfdaf65b609ba87bb93ef6e61f9f24e7c4976568432f2a4621b9",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/reasoning_tasks/configs/math500_deepseek/math500_deepseek_r1_hf_v1.yaml",
+      "archived_sha256": "21206d88999a86089b6b1c4d7934a24228c599f695679d776b6bb494f39868c6",
+      "packaged_sha256": "21206d88999a86089b6b1c4d7934a24228c599f695679d776b6bb494f39868c6",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/reasoning_tasks/configs/math500_deepseek/math500_deepseek_r1_hf_v1_shard_0.yaml",
+      "archived_sha256": "7923fbfe9571c60f29673647164048f32bd42a33ea0bbd4c60da2344e64f8205",
+      "packaged_sha256": "7923fbfe9571c60f29673647164048f32bd42a33ea0bbd4c60da2344e64f8205",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/reasoning_tasks/configs/math500_deepseek/math500_deepseek_r1_hf_v1_shard_1.yaml",
+      "archived_sha256": "9e06206e20e47c6f88d6be7f81f29c0691493480a68a030669ae5daef7dcefb9",
+      "packaged_sha256": "9e06206e20e47c6f88d6be7f81f29c0691493480a68a030669ae5daef7dcefb9",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/reasoning_tasks/configs/math500_deepseek/utils.py",
+      "archived_sha256": "e6dfc5c6982528f21d5224afe784e2df1cf1b98e4beffdd8939688ee82175c09",
+      "packaged_sha256": "e6dfc5c6982528f21d5224afe784e2df1cf1b98e4beffdd8939688ee82175c09",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/reasoning_tasks/continuous_hf.py",
+      "archived_sha256": "4b5f6e39148f0a08b8238483129f6362612fd31ba1f5374fb3c430439a429ff3",
+      "packaged_sha256": "4b5f6e39148f0a08b8238483129f6362612fd31ba1f5374fb3c430439a429ff3",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/reasoning_tasks/deepseek.py",
+      "archived_sha256": "cf5122b4ba850247979353c7ad061dd3415a5445e2bb6b6efb273392e05002c3",
+      "packaged_sha256": "cf5122b4ba850247979353c7ad061dd3415a5445e2bb6b6efb273392e05002c3",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/reasoning_tasks/execution.py",
+      "archived_sha256": "9d07775a8a133b1b81e940b834aa9a65413eebe0e884ba35110f13864304a488",
+      "packaged_sha256": "9d07775a8a133b1b81e940b834aa9a65413eebe0e884ba35110f13864304a488",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/reasoning_tasks/generation_recovery.py",
+      "archived_sha256": "57fdad3f60e221c57ce21e0795ce795db78d9087f7c97e6f4148b52d7228dd14",
+      "packaged_sha256": "57fdad3f60e221c57ce21e0795ce795db78d9087f7c97e6f4148b52d7228dd14",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/reasoning_tasks/generation_recovery_runtime.py",
+      "archived_sha256": "5e5d76b6e6c53478dbde2edea33e89537ab95a0d70f94e8147e29f5e23a8d859",
+      "packaged_sha256": "5e5d76b6e6c53478dbde2edea33e89537ab95a0d70f94e8147e29f5e23a8d859",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/reasoning_tasks/generation_recovery_tensors.py",
+      "archived_sha256": "e37b29ea507ee5052175772610971b848b7ffb2d3cb1343bb5f35ecdd57e8646",
+      "packaged_sha256": "e37b29ea507ee5052175772610971b848b7ffb2d3cb1343bb5f35ecdd57e8646",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/reasoning_tasks/gpqa_deepseek.py",
+      "archived_sha256": "a7f5257291b976a240700188d1ca9e3eb7d4b6c3f6bf6d6fc562e9786fdf810d",
+      "packaged_sha256": "a7f5257291b976a240700188d1ca9e3eb7d4b6c3f6bf6d6fc562e9786fdf810d",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/reasoning_tasks/gsm8k_deepseek.py",
+      "archived_sha256": "17e97bcbb063aaaba25f8a7a86ec4c2c9f85f40671cc9bdcd0c8a9ff9cbfd486",
+      "packaged_sha256": "17e97bcbb063aaaba25f8a7a86ec4c2c9f85f40671cc9bdcd0c8a9ff9cbfd486",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/reasoning_tasks/humaneval_sharding.py",
+      "archived_sha256": "da7affcc9dad58f39eb9f8543de3bc9e8bb9593362d3f2f3d2f98525d606b848",
+      "packaged_sha256": "da7affcc9dad58f39eb9f8543de3bc9e8bb9593362d3f2f3d2f98525d606b848",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/reasoning_tasks/math500_deepseek.py",
+      "archived_sha256": "6a96f86adfbdc7ed533ab68a2aef1b45d6cb73ba37dd33874c4a9a89ac2198c1",
+      "packaged_sha256": "6a96f86adfbdc7ed533ab68a2aef1b45d6cb73ba37dd33874c4a9a89ac2198c1",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/reasoning_tasks/math500_sharding.py",
+      "archived_sha256": "da7affcc9dad58f39eb9f8543de3bc9e8bb9593362d3f2f3d2f98525d606b848",
+      "packaged_sha256": "da7affcc9dad58f39eb9f8543de3bc9e8bb9593362d3f2f3d2f98525d606b848",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/reasoning_tasks/preset_registry.py",
+      "archived_sha256": "fe084a926224bc9ed857129676411e1cf896dfb46172eb4bcf06dbfcd45c9823",
+      "packaged_sha256": "fe084a926224bc9ed857129676411e1cf896dfb46172eb4bcf06dbfcd45c9823",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/reasoning_tasks/protocol.py",
+      "archived_sha256": "982b23e3707fd107bc9cde0ae29150caa7086afbde0edfa5ce480f76c0c000d0",
+      "packaged_sha256": "982b23e3707fd107bc9cde0ae29150caa7086afbde0edfa5ce480f76c0c000d0",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/reasoning_tasks/reporting.py",
+      "archived_sha256": "24fb1bb858596648fdaf86fb0a0cf088b253d6d43fe0b1b33edc1704ef16a98e",
+      "packaged_sha256": "24fb1bb858596648fdaf86fb0a0cf088b253d6d43fe0b1b33edc1704ef16a98e",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/reasoning_tasks/runtime.py",
+      "archived_sha256": "0f6419da2bcbbe815949e29edabc06d3d62ab23337c9c8019d9fbbb59d01d8e6",
+      "packaged_sha256": "0f6419da2bcbbe815949e29edabc06d3d62ab23337c9c8019d9fbbb59d01d8e6",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/reasoning_tasks/sampling.py",
+      "archived_sha256": "b051abf8d030a994f62403fe4331d733637401c1718fa5482f71ce1543a0a0d5",
+      "packaged_sha256": "b051abf8d030a994f62403fe4331d733637401c1718fa5482f71ce1543a0a0d5",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/reasoning_tasks/unsafe.py",
+      "archived_sha256": "1f545bf97027c0038811381e87786dd805adb0a5d5d59d43bde476d5f795af25",
+      "packaged_sha256": "1f545bf97027c0038811381e87786dd805adb0a5d5d59d43bde476d5f795af25",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/rtl_sim.py",
+      "archived_sha256": "b9d82e5646eddcd1ddf6bcb62c2408c011e7b2468effff3c57f304bf6f05dcec",
+      "packaged_sha256": "b9d82e5646eddcd1ddf6bcb62c2408c011e7b2468effff3c57f304bf6f05dcec",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/stats.py",
+      "archived_sha256": "c5bad79d1cf3a97670eb85bffb1895ba0893e23bf321cba7046fe869ae542614",
+      "packaged_sha256": "c5bad79d1cf3a97670eb85bffb1895ba0893e23bf321cba7046fe869ae542614",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/utils/__init__.py",
+      "archived_sha256": "3def80c91d34bcb1c4ff0885e075d9a91826661df480611563cf03782a5c2355",
+      "packaged_sha256": "3def80c91d34bcb1c4ff0885e075d9a91826661df480611563cf03782a5c2355",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/utils/collectors.py",
+      "archived_sha256": "9a04337fef1fd31bf5f8cd1742eba7a0336ae1ebf2d40bf115d0ea285958d5bd",
+      "packaged_sha256": "9a04337fef1fd31bf5f8cd1742eba7a0336ae1ebf2d40bf115d0ea285958d5bd",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/utils/fp4.py",
+      "archived_sha256": "11b49c1fd1b179dff7559be857dd08855645903e61c2cd8e969087eb498799d3",
+      "packaged_sha256": "11b49c1fd1b179dff7559be857dd08855645903e61c2cd8e969087eb498799d3",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/utils/io.py",
+      "archived_sha256": "6273b5a9e3f181afe4a0192a5bc2be1a8aede23eb84a99c671f3253151e4a802",
+      "packaged_sha256": "6273b5a9e3f181afe4a0192a5bc2be1a8aede23eb84a99c671f3253151e4a802",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/utils/model.py",
+      "archived_sha256": "5807773b04fb5aa8587ebda5f5cc2d857f496ddaa52e335ad34b4a8cbb5c8d45",
+      "packaged_sha256": "5807773b04fb5aa8587ebda5f5cc2d857f496ddaa52e335ad34b4a8cbb5c8d45",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/utils/monitor.py",
+      "archived_sha256": "72d003db46380a8aa219379b11e9ec2bbac139679fd7b7ec43b355cd0f727372",
+      "packaged_sha256": "72d003db46380a8aa219379b11e9ec2bbac139679fd7b7ec43b355cd0f727372",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/utils/nvfp4.py",
+      "archived_sha256": "792f80d298382983c715a07ec2e755ab8bc0415243b846d4e3a60e14a2768cec",
+      "packaged_sha256": "792f80d298382983c715a07ec2e755ab8bc0415243b846d4e3a60e14a2768cec",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/utils/nvfp4_codepoint_stats.py",
+      "archived_sha256": "a8889c4f2ce5c241dff8d73f4dfe81e02bfc80c6854b39b84ed0a8511add9506",
+      "packaged_sha256": "a8889c4f2ce5c241dff8d73f4dfe81e02bfc80c6854b39b84ed0a8511add9506",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/utils/nvfp4_fast_load.py",
+      "archived_sha256": "2fe6e98aca5e99e425826ae48f626d0c4a22a03ee4e5c3da0fa05258fd509412",
+      "packaged_sha256": "2fe6e98aca5e99e425826ae48f626d0c4a22a03ee4e5c3da0fa05258fd509412",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/utils/nvfp4_runtime.py",
+      "archived_sha256": "c30a8a8b339f07dd9744f37b5d738e3970adec84f44a27d352deda6ba159d617",
+      "packaged_sha256": "c30a8a8b339f07dd9744f37b5d738e3970adec84f44a27d352deda6ba159d617",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/utils/nvfp4_trainable.py",
+      "archived_sha256": "7efcde4349f3f1cd36733f95c590ee307ff932f97b8d77b4c136b34320e81521",
+      "packaged_sha256": "7efcde4349f3f1cd36733f95c590ee307ff932f97b8d77b4c136b34320e81521",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/utils/qwen_moe_hessian.py",
+      "archived_sha256": "99262ecee1895be99cabb2310d385eda39951c2e26daf501e46b65d46f5ab024",
+      "packaged_sha256": "99262ecee1895be99cabb2310d385eda39951c2e26daf501e46b65d46f5ab024",
+      "change": "byte-identical verified runtime"
+    },
+    {
+      "path": "sms/utils/source_pin.py",
+      "archived_sha256": "ab354bde1d1ddac80c7ca75fd83858bef36fffccf4e4f6d4855381111f12b721",
+      "packaged_sha256": "ab354bde1d1ddac80c7ca75fd83858bef36fffccf4e4f6d4855381111f12b721",
+      "change": "byte-identical verified runtime"
+    }
+  ]
+}

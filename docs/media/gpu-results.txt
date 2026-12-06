@@ -1,0 +1,28 @@
+n4la-ae$ python3 tools/show_gpu_results.py
+Recorded NVIDIA B200 results
+Quick Qwen3-8B NVFP4 (one window per corpus)  Wiki 7.6611  C4 16.1418  69.48 s
+
+Table I layout | WikiText-2 / C4 PPL and mean zero-shot accuracy (%)
+
+Qwen
+                  Qwen3-8B          |      Qwen3.6-35B-A3B      |     Qwen3.5-122B-A10B
+Method     Wiki ↓     C4 ↓    Acc ↑ |  Wiki ↓     C4 ↓    Acc ↑ |  Wiki ↓     C4 ↓    Acc ↑
+-------------------------------------------------------------------------------------------
+NVFP4      8.7487  14.9503    71.28 |  6.1499  10.7009    73.49 |  4.6866   9.6245    75.42
+SPR-1:4    8.8641  15.1735    70.62 |  6.1096  10.8896    74.17 |  4.6935   9.6848    75.28
+
+Nemotron
+                 Nano-9B-v2         |      3-Nano-30B-A3B       |     3-Super-120B-A12B
+Method     Wiki ↓     C4 ↓    Acc ↑ |  Wiki ↓     C4 ↓    Acc ↑ |  Wiki ↓     C4 ↓    Acc ↑
+-------------------------------------------------------------------------------------------
+NVFP4      7.1793  12.1297    71.84 |  7.0383  12.5922    69.04 |  4.3997   9.3390    77.44
+SPR-1:4    7.2174  12.1877    71.83 |  7.0945  12.6621    68.90 |  4.5031   9.5747    77.44
+
+Table III layout | DeepSeek-R1-Distill-Qwen-32B accuracy (%)
+Task             R             NVFP4           SPR-1:4     Δ (pp)        95% CI (pp)
+----             -             -----           -------     ------        -----------
+MMLU             1            80.687            79.981     -0.705                  —
+GPQA-Diamond     5    62.828 ± 1.047    62.020 ± 1.936     -0.808                  —
+GSM8K            5    84.928 ± 0.125    87.733 ± 0.540     +2.805   [+2.002, +3.609]
+AIME 2024       64    68.698 ± 5.898    66.458 ± 6.282     -2.240                  —
+MATH-500         5    93.840 ± 0.792    94.040 ± 0.888     +0.200                  —

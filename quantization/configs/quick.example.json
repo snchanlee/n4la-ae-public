@@ -1,0 +1,13 @@
+{
+  "CUDA_VISIBLE_DEVICES": "0",
+  "N4LA_TEXTS_DIR": "/data/frozen-eval",
+  "N4LA_OUTPUT_DIR": "/scratch/n4la-evaluation",
+  "N4LA_WORKERS": 4,
+  "N4LA_BATCH_SIZE": 4,
+  "N4LA_QWEN_MODEL_DIR": "/data/models/qwen3-8b-nvfp4",
+  "N4LA_QWEN_NVFP4": "/data/models/qwen3-8b-nvfp4",
+  "N4LA_QWEN_SPR_1_4": "/data/checkpoints/qwen3-8b/spr-1-4",
+  "N4LA_NANO_MODEL_DIR": "/data/models/nano9b-nvfp4",
+  "N4LA_NANO_NVFP4": "/data/models/nano9b-nvfp4",
+  "N4LA_NANO_SPR_1_4": "/data/checkpoints/nano9b/spr-1-4"
+}

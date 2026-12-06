@@ -1,0 +1,9 @@
+.git
+**/results
+**/.cache
+**/.venv
+**/.env*
+**/__pycache__
+**/.pytest_cache
+**/.ruff_cache
+**/*.egg-info

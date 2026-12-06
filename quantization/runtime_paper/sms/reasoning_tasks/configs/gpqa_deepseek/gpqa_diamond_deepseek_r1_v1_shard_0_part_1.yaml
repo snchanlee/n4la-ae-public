@@ -1,0 +1,38 @@
+task: gpqa_diamond_deepseek_r1_v1_shard_0_part_1
+dataset_path: Idavidrein/gpqa
+dataset_name: gpqa_diamond
+output_type: generate_until
+training_split: null
+validation_split: train
+test_split: null
+process_docs: !function utils.process_gpqa_shard_0_part_1
+doc_to_text: |-
+  Answer the following multiple choice question.
+  The last line of your response should be of the following format: 'Answer: $LETTER' (without quotes) where LETTER is one of ABCD.
+  Think step by step before answering.
+
+  {{Question}}
+
+  A) {{choice1}}
+  B) {{choice2}}
+  C) {{choice3}}
+  D) {{choice4}}
+doc_to_target: "{{answer}}"
+process_results: !function utils.process_gpqa_results
+metric_list:
+  - metric: exact_match
+    aggregation: mean
+    higher_is_better: true
+generation_kwargs:
+  max_gen_toks: 32768
+  do_sample: true
+  temperature: 0.6
+  top_p: 0.95
+  until:
+    - "</s>"
+    - "<|im_end|>"
+    - "<|eot_id|>"
+repeats: 8
+num_fewshot: 0
+metadata:
+  version: open_r1_v1_shard_0_part_1

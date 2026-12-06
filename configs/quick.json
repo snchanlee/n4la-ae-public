@@ -1,0 +1,7 @@
+{
+  "profile": "quick",
+  "scope": "quality",
+  "models": ["qwen3-8b"],
+  "methods": ["nvfp4"],
+  "workers": 2
+}

@@ -1,0 +1,12 @@
+{
+  "CUDA_VISIBLE_DEVICES": "0",
+  "N4LA_REASONING_MODEL_DIR": "/data/models/deepseek-r1-distill-qwen-32b-nvfp4",
+  "N4LA_REASONING_NVFP4": "/data/models/deepseek-r1-distill-qwen-32b-nvfp4",
+  "N4LA_REASONING_SPR_1_4": "/data/checkpoints/deepseek32b/spr-vllm-fused",
+  "N4LA_REASONING_TASKS_DIR": "/data/frozen-reasoning",
+  "N4LA_REASONING_OUTPUT_DIR": "/scratch/n4la-reasoning",
+  "N4LA_REASONING_BACKEND": "vllm-bfp8",
+  "N4LA_REASONING_LOAD_STRATEGY": "eager",
+  "N4LA_REASONING_QUICK_TOKENS": 1024,
+  "N4LA_REASONING_GPU_MEMORY_UTILIZATION": 0.92
+}

@@ -1,0 +1,23 @@
+n4la-ae$ python3 simulator/tools/reproduce_hardware.py all --output results/hardware --workers 6
+Figure 8  |  Compute results (10 designs)
+Design     Area (mm2)  Power (mW)   TOPS/mm2     TOPS/W
+---------  ----------  ----------  ---------  ---------
+Dense-Mul    0.151226   79.021167   6.771302  12.958553
+Dense-SA     0.153003   71.821167   6.692666  14.257635
+MSQ-A4       0.196207   54.708063   5.218966  18.717533
+MSQ-A8       0.312161   84.309144   3.280358  12.145776
+M2XFP        0.211296   68.334495   4.846286  14.985111
+NV-M2XFP     0.231891   65.667130   4.415870  15.593799
+N4LA-1:2     0.114056   49.552716   8.978046  20.664861
+N4LA-1:4     0.091793   37.488645  11.155555  27.314938
+N4LA-1:8     0.086230   34.806706  11.875268  29.419618
+N4LA-1:16    0.082863   32.993972  12.357777  31.035972
+
+Figure 10  |  N4LA-1:4 system results (216 cases)
+Metric vs Dense-Mul (%)     B=1    B=16   B=256
+-----------------------  ------  ------  ------
+Prefill energy saved     20.538  23.022  23.077
+Decode energy saved       2.480   2.581   4.499
+Prefill throughput gain  22.194  22.089  22.624
+Decode throughput gain    0.687   0.600   8.074
+Prefill energy saved vs Dense-SA (B=16): 19.322%

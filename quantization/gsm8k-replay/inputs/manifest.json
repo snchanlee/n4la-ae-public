@@ -1,0 +1,13 @@
+{
+  "schema": "n4la-exact-historical-gsm8k-inputs-v1",
+  "status": "verified_paper_linked_inputs",
+  "questions": 1319,
+  "repeats": 5,
+  "requests": 6595,
+  "order": "original samples order within repeat0..4",
+  "input_sha256": "079b219c569684e4339b5d15e93b80e319c1d989f648e79fdea8b287b6bb5f32",
+  "historical_prompt_seed_gold_pairing_exact": true,
+  "prompt_rendering_performed": false,
+  "responses_exported": false,
+  "input_file": "gsm8k.jsonl"
+}

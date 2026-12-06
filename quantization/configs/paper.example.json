@@ -1,0 +1,15 @@
+{
+  "scope": "all",
+  "profile": "full",
+  "models": ["qwen3-8b", "qwen3.6-35b-a3b", "qwen3.5-122b-a10b", "nano9b", "nemotron3-nano-30b-a3b", "nemotron3-super-120b-a12b"],
+  "methods": ["nvfp4", "spr"],
+  "ratio": "1:4",
+  "work_dir": "/path/to/private-work",
+  "gpus": ["0", "1"],
+  "workers": 4,
+  "batch_size": "auto",
+  "setup_environment": true,
+  "allow_download": true,
+  "allow_network": true,
+  "reasoning": {"tasks": ["mmlu", "gpqa_diamond", "gsm8k", "aime24", "math500"]}
+}

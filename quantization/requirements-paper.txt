@@ -1,0 +1,6 @@
+# Quality/PPL/AvgAcc environment. CUDA wheels and toolkit must match the host.
+-r requirements.txt
+math-verify==0.9.0
+flash-linear-attention==0.6.0
+mamba-ssm==2.3.2.post1
+causal-conv1d==1.6.2.post1

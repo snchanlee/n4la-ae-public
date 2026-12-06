@@ -1,0 +1,1 @@
+{"Dense-3A":{"drain_cycles":5},"Dense-Mul":{"drain_cycles":9},"Dense-SA":{"drain_cycles":5},"M2XFP":{"drain_cycles":2},"MSQ-A4":{"drain_cycles":8},"MSQ-A8":{"drain_cycles":8},"N4LA-1:4":{"drain_cycles":4},"NV-M2XFP":{"drain_cycles":2}}

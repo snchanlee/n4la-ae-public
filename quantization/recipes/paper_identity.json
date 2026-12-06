@@ -1,0 +1,488 @@
+{
+  "schema": 1,
+  "source": "official Hugging Face immutable revision file metadata; original native export restore receipts",
+  "models": {
+    "qwen3-8b": {
+      "repo": "nvidia/Qwen3-8B-NVFP4",
+      "revision": "ccd10a893cbca613259517c3efe08e151ddf2b8e",
+      "metadata": {
+        "config.json": {
+          "bytes": 2679,
+          "git_sha1": "c64865cf72cff7fc7e81e7b7da24c312bce68d64"
+        },
+        "merges.txt": {
+          "bytes": 1671853,
+          "git_sha1": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7"
+        },
+        "special_tokens_map.json": {
+          "bytes": 388,
+          "git_sha1": "9d0327fbaf1691eebf8ed3120327fc40f5774a55"
+        },
+        "tokenizer.json": {
+          "bytes": 11422654,
+          "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+        },
+        "tokenizer_config.json": {
+          "bytes": 5407,
+          "git_sha1": "eb89444dcfb54dacaadc35b8735b57b677b8662a"
+        },
+        "vocab.json": {
+          "bytes": 2776833,
+          "git_sha1": "4783fe10ac3adce15ac8f358ef5462739852c569"
+        }
+      },
+      "hf_weights": {
+        "model-00001-of-00002.safetensors": {
+          "bytes": 4987209424,
+          "sha256": "6c13ef7322f4e5460858782e32da7e34b6c6fa8148cbeb70abcd2b44455d43f0"
+        },
+        "model-00002-of-00002.safetensors": {
+          "bytes": 1409856960,
+          "sha256": "cf084e6b0e9f4bed9d15b6a454c34c0a1e8c4b74668db62b4063defc5a601c96"
+        }
+      }
+    },
+    "qwen3.6-35b-a3b": {
+      "repo": "nvidia/Qwen3.6-35B-A3B-NVFP4",
+      "revision": "1355db6a052410cfd62085d94b58866fd0f2c3c5",
+      "metadata": {
+        "config.json": {
+          "bytes": 58110,
+          "git_sha1": "ec1f82c006fd5db6d0b5fa1a59e16fbda9a5c1dd"
+        },
+        "tokenizer.json": {
+          "bytes": 12807982,
+          "sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+        },
+        "tokenizer_config.json": {
+          "bytes": 16718,
+          "git_sha1": "28d96ff303d1d20350185caf4bf037045916ed35"
+        },
+        "vocab.json": {
+          "bytes": 6722759,
+          "git_sha1": "0aa0ce0658d60ac4a5d609f4eadb0e8e43514176"
+        }
+      },
+      "hf_weights": {
+        "model-00001-of-00003.safetensors": {
+          "bytes": 10006877608,
+          "sha256": "07141c2db92e47bc08777132cd1a0323faf300eab3a7d7c111bc2bf075fda050"
+        },
+        "model-00002-of-00003.safetensors": {
+          "bytes": 10003595752,
+          "sha256": "6dea9c759a0f941cf9e1cc1501216b0e107966a66c90425050e212efbd053f02"
+        },
+        "model-00003-of-00003.safetensors": {
+          "bytes": 3413864960,
+          "sha256": "9758875fc55e49561165f4a44342b654c123c3e25c6811b34abb83553fb1a164"
+        }
+      }
+    },
+    "qwen3.5-122b-a10b": {
+      "repo": "nvidia/Qwen3.5-122B-A10B-NVFP4",
+      "revision": "98915d837c4e7c87ac8296d02e89de19b3207e6d",
+      "metadata": {
+        "config.json": {
+          "bytes": 14274,
+          "git_sha1": "fad015ce35d54feb50039ac0d190c1888f54b3fa"
+        },
+        "tokenizer.json": {
+          "bytes": 12807982,
+          "sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+        },
+        "tokenizer_config.json": {
+          "bytes": 16710,
+          "git_sha1": "eda48d3e75a8e59a8479ee4ec8b37f76e711d9c1"
+        },
+        "vocab.json": {
+          "bytes": 6722759,
+          "git_sha1": "0aa0ce0658d60ac4a5d609f4eadb0e8e43514176"
+        }
+      },
+      "hf_weights": {
+        "model-00001-of-00009.safetensors": {
+          "bytes": 10000615592,
+          "sha256": "1250c8e43ec02e981fe3945317923d03e294543710e50018b9de6dc3e5ca5a98"
+        },
+        "model-00002-of-00009.safetensors": {
+          "bytes": 10002004216,
+          "sha256": "e82c2c017adeb6f7fd7ccb8514c9d502e994f2a1a3276a33cbbd5fa7550195de"
+        },
+        "model-00003-of-00009.safetensors": {
+          "bytes": 10001267992,
+          "sha256": "9739b910c9cd1995bbb25ac8ee75d14cda47bb5c9caca72290e4625df451cb85"
+        },
+        "model-00004-of-00009.safetensors": {
+          "bytes": 10002020448,
+          "sha256": "1c971546e7b89b0ecaef7397eda0efcd42814ceb749efec0d6617e0bee48819c"
+        },
+        "model-00005-of-00009.safetensors": {
+          "bytes": 10001267592,
+          "sha256": "abbf91a68fc49cc7011801cadc590d0748f3ad4f3eb1a1fe7e0517e683d96a6d"
+        },
+        "model-00006-of-00009.safetensors": {
+          "bytes": 9974109760,
+          "sha256": "f3b73a17118bf693b700904cf4f71f3feb889084731fb71bd62f75cd8871d089"
+        },
+        "model-00007-of-00009.safetensors": {
+          "bytes": 10002339192,
+          "sha256": "1080813452cbde25f1f44cda024fed273f2c98706917598624d611041da71fea"
+        },
+        "model-00008-of-00009.safetensors": {
+          "bytes": 9999073984,
+          "sha256": "b1b5056e7c0fd993a114a471037a0fb0e59a7d7c3d0115f076270e5b53d3b88b"
+        },
+        "model-00009-of-00009.safetensors": {
+          "bytes": 3512306232,
+          "sha256": "ea8a02e3dbb998dd9010bf9a2871925363da998d05b8197b2a5d949832d6c9b0"
+        }
+      },
+      "native_files": {
+        "metadata.json": {
+          "bytes": 385,
+          "sha256": "ac0fe822464790ace7156368f3cea88c875a63e5fdb1987b574ea398afc501cc"
+        },
+        "tensor-00000-of-00010.safetensors": {
+          "bytes": 8591180632,
+          "sha256": "a7a50e914bbeec020f2b800063e855fbf093075d6e2544180f19c1b2a85ea268"
+        },
+        "tensor-00001-of-00010.safetensors": {
+          "bytes": 8590627416,
+          "sha256": "5a68687f8d5974d53d0f2d8b5236a56b49b2dcfc31a0fb82b20c2a29be1965a2"
+        },
+        "tensor-00002-of-00010.safetensors": {
+          "bytes": 8591453976,
+          "sha256": "9c1a830853c523568a81017d860c34563d92259fcbbf8926e9f0a20ccb7ac104"
+        },
+        "tensor-00003-of-00010.safetensors": {
+          "bytes": 8590642824,
+          "sha256": "e14e62e138fd0dcb5521521b79eb2744945ff8dfe7ed5245555cde69050a62f7"
+        },
+        "tensor-00004-of-00010.safetensors": {
+          "bytes": 8591454928,
+          "sha256": "2dd1bdfe37a044193a735200099a8a4364496a46e3f1eb471b3818b69531729f"
+        },
+        "tensor-00005-of-00010.safetensors": {
+          "bytes": 8591044360,
+          "sha256": "24af1425282ce04bd94b95f4854f74f5aa498add5fd0f6e63945260ae54221bb"
+        },
+        "tensor-00006-of-00010.safetensors": {
+          "bytes": 8575067880,
+          "sha256": "238d13b0a3da9328c41962aeb1c9431558bb504432a4fb0d8e48ceffd828769e"
+        },
+        "tensor-00007-of-00010.safetensors": {
+          "bytes": 8590201176,
+          "sha256": "00c1217006f2772d94caa791b10cf9a3872ef57df55ebb526a8ac3668476e27a"
+        },
+        "tensor-00008-of-00010.safetensors": {
+          "bytes": 8591043792,
+          "sha256": "e5f19d2f27e9c58b38b31ab17692103b9e20541ccbdebffe70af2a8c29ee9bfb"
+        },
+        "tensor-00009-of-00010.safetensors": {
+          "bytes": 239092664,
+          "sha256": "9cd941de56e1693a8d335a3c3a0aee98beadd8d7907c1f3402e43e60d4235950"
+        }
+      }
+    },
+    "nano9b": {
+      "repo": "nvidia/NVIDIA-Nemotron-Nano-9B-v2-NVFP4",
+      "revision": "8556c9164ddb43fe1f4f4ad730593b3c5e3f7328",
+      "metadata": {
+        "config.json": {
+          "bytes": 1592,
+          "git_sha1": "45cece0020cb2169ccc5e468efc37a870f0aa10a"
+        },
+        "nemotron_toolcall_parser_streaming.py": {
+          "bytes": 21296,
+          "git_sha1": "3f3188829d00fdb595130a4bac4f181362a51623"
+        },
+        "special_tokens_map.json": {
+          "bytes": 422,
+          "git_sha1": "48f887e5f25bd8bbef22fcada4a251ee67042aa4"
+        },
+        "tokenizer.json": {
+          "bytes": 17078330,
+          "sha256": "3277c00fe5fb3963b3cb7c07b7f183722d2af4d775a4aea7cfb3684d7cccbc2f"
+        },
+        "tokenizer_config.json": {
+          "bytes": 181327,
+          "git_sha1": "b85dc770e1b67cb21781d15aca5577ddf2aee31b"
+        }
+      },
+      "hf_weights": {
+        "model-00001-of-00010.safetensors": {
+          "bytes": 3965505744,
+          "sha256": "cedcf7e808ded1eec3f9fd50fb67d9aedcc1972af959820d4845cf3411c2455e"
+        },
+        "model-00002-of-00010.safetensors": {
+          "bytes": 3869719216,
+          "sha256": "f0cc38d146c52334878086254b8cdc0183533f23f1d41fac0f0a7aff0b14da04"
+        },
+        "model-00003-of-00010.safetensors": {
+          "bytes": 40,
+          "sha256": "60d95b10b6e140a9626a7058d5038528f2ff80148dc4569b881db56052046509"
+        },
+        "model-00004-of-00010.safetensors": {
+          "bytes": 40,
+          "sha256": "60d95b10b6e140a9626a7058d5038528f2ff80148dc4569b881db56052046509"
+        },
+        "model-00005-of-00010.safetensors": {
+          "bytes": 40,
+          "sha256": "60d95b10b6e140a9626a7058d5038528f2ff80148dc4569b881db56052046509"
+        },
+        "model-00006-of-00010.safetensors": {
+          "bytes": 40,
+          "sha256": "60d95b10b6e140a9626a7058d5038528f2ff80148dc4569b881db56052046509"
+        },
+        "model-00007-of-00010.safetensors": {
+          "bytes": 40,
+          "sha256": "60d95b10b6e140a9626a7058d5038528f2ff80148dc4569b881db56052046509"
+        },
+        "model-00008-of-00010.safetensors": {
+          "bytes": 40,
+          "sha256": "60d95b10b6e140a9626a7058d5038528f2ff80148dc4569b881db56052046509"
+        },
+        "model-00009-of-00010.safetensors": {
+          "bytes": 40,
+          "sha256": "60d95b10b6e140a9626a7058d5038528f2ff80148dc4569b881db56052046509"
+        },
+        "model-00010-of-00010.safetensors": {
+          "bytes": 40,
+          "sha256": "60d95b10b6e140a9626a7058d5038528f2ff80148dc4569b881db56052046509"
+        }
+      },
+      "external_code": {
+        "repo": "nvidia/NVIDIA-Nemotron-Nano-9B-v2",
+        "revision": "6533e8de2c68e4536bf7c411d7a3ce5734111476",
+        "files": {
+          "configuration_nemotron_h.py": {
+            "bytes": 12176,
+            "git_sha1": "2b5c451b4a36e39ed50ed9a73026d4fc655d47d2"
+          },
+          "modeling_nemotron_h.py": {
+            "bytes": 79013,
+            "git_sha1": "7ac44be3f81a286de7dbf73dedaed31f2339e09e"
+          },
+          "nemotron_toolcall_parser_no_streaming.py": {
+            "bytes": 3723,
+            "git_sha1": "3d2fb8f5d0e38bbcf2f024e7734b0f4abd12bb96"
+          },
+          "nemotron_toolcall_parser_streaming.py": {
+            "bytes": 21296,
+            "git_sha1": "3f3188829d00fdb595130a4bac4f181362a51623"
+          }
+        }
+      }
+    },
+    "nemotron3-nano-30b-a3b": {
+      "repo": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-NVFP4",
+      "revision": "6efb4a2a1c1fa277ce7b3df7a1416255011b1c99",
+      "metadata": {
+        "config.json": {
+          "bytes": 1817,
+          "git_sha1": "6b2510909bcc6a25c83b9c54092c011d6dcc31f4"
+        },
+        "configuration_nemotron_h.py": {
+          "bytes": 12893,
+          "git_sha1": "639b30de95ae1ca9ad0c3d8b504ae6211f5d8996"
+        },
+        "modeling_nemotron_h.py": {
+          "bytes": 83779,
+          "git_sha1": "a81defb1665c23e8d40562fc5ce0f5e01c4c9b9f"
+        },
+        "nano_v3_reasoning_parser.py": {
+          "bytes": 798,
+          "git_sha1": "d3ea6626404ebcd28042d67c84a0224bcec1d215"
+        },
+        "special_tokens_map.json": {
+          "bytes": 420,
+          "git_sha1": "0d5c2c9dba131d5da20e58336dd09b022142ea50"
+        },
+        "tokenizer.json": {
+          "bytes": 17077485,
+          "sha256": "c6021eb6847e682f89aa52d5eb6e8c7d902a23acfc8137e25211cf84828f1592"
+        },
+        "tokenizer_config.json": {
+          "bytes": 188049,
+          "git_sha1": "3ad9eea1e335b8cd5fb9a3af40f012f0d6fd2985"
+        }
+      },
+      "hf_weights": {
+        "model-00001-of-00005.safetensors": {
+          "bytes": 3998838864,
+          "sha256": "2fdac76b3e4906ce0fb0dd33ab51f011372a5473e0d6c5bb479b6f10d3f29fdb"
+        },
+        "model-00002-of-00005.safetensors": {
+          "bytes": 4000414120,
+          "sha256": "559806ee0cb6edcfc01805e24bac9182cb2611bad3993e0da05487d7a79b4f38"
+        },
+        "model-00003-of-00005.safetensors": {
+          "bytes": 3999641680,
+          "sha256": "d820849788701123d041501fb8ac88e4ade24a28a63cd663118797cfae910be2"
+        },
+        "model-00004-of-00005.safetensors": {
+          "bytes": 4000413336,
+          "sha256": "f5ccb7cfa7870ab2d099134c3f771ad4a158e0421b3bf7b2a0da53311a09cb14"
+        },
+        "model-00005-of-00005.safetensors": {
+          "bytes": 3343488520,
+          "sha256": "c9dd9142839367ad274019a7683bc84993217c8a63e70dd8e18656de0c4050eb"
+        }
+      }
+    },
+    "nemotron3-super-120b-a12b": {
+      "repo": "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+      "revision": "ff433f5493e25d631c9f12b5d55c674229923d02",
+      "metadata": {
+        "__init__.py": {
+          "bytes": 0,
+          "git_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+        },
+        "config.json": {
+          "bytes": 7411248,
+          "git_sha1": "25fdfa00f468ad953fc5516aeab78a128332da1a"
+        },
+        "configuration_nemotron_h.py": {
+          "bytes": 19822,
+          "git_sha1": "b0577e12c52dac6d40529081c2c316b08b3b7ecf"
+        },
+        "modeling_nemotron_h.py": {
+          "bytes": 82338,
+          "git_sha1": "de290021078450c4d5042f66dd74b8eecf1d3eb3"
+        },
+        "special_tokens_map.json": {
+          "bytes": 563,
+          "git_sha1": "0451f37912edb7f8a4bf04d77eef13f6130f0515"
+        },
+        "super_v3_reasoning_parser.py": {
+          "bytes": 1909,
+          "git_sha1": "e3ac376058bf821fce8d7482ab1c2523d6e9c801"
+        },
+        "tokenizer.json": {
+          "bytes": 17077484,
+          "sha256": "623c34567aebb18582765289fbe23d901c62704d6518d71866e0e58db892b5b7"
+        },
+        "tokenizer_config.json": {
+          "bytes": 177209,
+          "git_sha1": "c96e5ad00986bfa0b666d4bc425666f1c51d6d1b"
+        }
+      },
+      "hf_weights": {
+        "model-00001-of-00017.safetensors": {
+          "bytes": 5000122600,
+          "sha256": "3d31c241fb777f44342ac3c298147bb82ddcaa64214c555494d8fab397218d0e"
+        },
+        "model-00002-of-00017.safetensors": {
+          "bytes": 4977660672,
+          "sha256": "78d4a5ad26841e04ea92ae3d6b6b29ab9069b4ea27155b93213a5bfbeef85081"
+        },
+        "model-00003-of-00017.safetensors": {
+          "bytes": 5001219144,
+          "sha256": "ecb72debb5d274b4beb74fb993a44e4f8ac27d640ecadaf656ed7de178942429"
+        },
+        "model-00004-of-00017.safetensors": {
+          "bytes": 5000841128,
+          "sha256": "a7d1c68e827296ee4bfc0ca4fe2c6a545c48b7a7f5148d9ebf4872c6fb123106"
+        },
+        "model-00005-of-00017.safetensors": {
+          "bytes": 5000389560,
+          "sha256": "1d432c9c783453c6efa69d01228023b407be77e7bfea2909b2023c03df07df6a"
+        },
+        "model-00006-of-00017.safetensors": {
+          "bytes": 4995800552,
+          "sha256": "037ea60b87cb2b8ce12beb7164c5382f4d97723c24cdbacc9fc188ae5a28f47b"
+        },
+        "model-00007-of-00017.safetensors": {
+          "bytes": 5000688960,
+          "sha256": "3c0527dac96fd91874427f04e92c1df43585503608a487a4c8ffcf9d5f925bd4"
+        },
+        "model-00008-of-00017.safetensors": {
+          "bytes": 5000478392,
+          "sha256": "ef6e73f64c3d7242a50230a288811eaa56aa2d9c6da9040b90361e6b9245bc26"
+        },
+        "model-00009-of-00017.safetensors": {
+          "bytes": 5000199288,
+          "sha256": "b4f598068350b93d42c486e537239dabc4661545ea2d39c8f0bb7ca23223c4f5"
+        },
+        "model-00010-of-00017.safetensors": {
+          "bytes": 4997005048,
+          "sha256": "bf8bf1f4e2e01591c3d91f4b51f4f00252e14715132278177cab6ecc76511884"
+        },
+        "model-00011-of-00017.safetensors": {
+          "bytes": 5000780360,
+          "sha256": "ac436f2e1af8185dc3b093e1527f3297b93fd639ab84ad208376bd82d5e94e94"
+        },
+        "model-00012-of-00017.safetensors": {
+          "bytes": 5000527232,
+          "sha256": "7814c9ae0dc394beb4709ebf0c7e976214e2770b322fa2422bc467446dd97023"
+        },
+        "model-00013-of-00017.safetensors": {
+          "bytes": 5001126000,
+          "sha256": "b13aa79c0879539c4a514489497bccd21e23ec597d8112ba91808767fcbd4d92"
+        },
+        "model-00014-of-00017.safetensors": {
+          "bytes": 5000330504,
+          "sha256": "1d8781b2643ca6566e7bdae77c275b62785de3502c5337b8cb53558df2477eed"
+        },
+        "model-00015-of-00017.safetensors": {
+          "bytes": 4996320352,
+          "sha256": "5f6c3c0f842055418b0420dbeeba6b737d892d9d849725d956603a714f44745e"
+        },
+        "model-00016-of-00017.safetensors": {
+          "bytes": 4998674800,
+          "sha256": "a5f795056a1ac69546ce8f5bccdcab3b6cb7142426024a81f23c15d3d45aa51e"
+        },
+        "model-00017-of-00017.safetensors": {
+          "bytes": 345784264,
+          "sha256": "218355cf69f1f9d3efa1b5c8b5f531e28e1aa50a3d869ee768ba9835d936e182"
+        }
+      },
+      "native_files": {
+        "metadata.json": {
+          "bytes": 421,
+          "sha256": "37f4feae06c533f270d5503e1c8077f4470de60ee44fca8ab5b07a3b93c457ff"
+        },
+        "tensor-00000-of-00010.safetensors": {
+          "bytes": 8591775744,
+          "sha256": "f2578e0c0371d1f51d1010cc12fed2f793056c0a4ac154d109a19d9cda82a9c6"
+        },
+        "tensor-00001-of-00010.safetensors": {
+          "bytes": 8591277104,
+          "sha256": "f91f34477853da26283b9d656fe9bf646ca99c28821d64e431862b3c626a6695"
+        },
+        "tensor-00002-of-00010.safetensors": {
+          "bytes": 8577032872,
+          "sha256": "3b8b5120fdc0908ce752e956e2a4d22724f7d8d6aa4d603beb3e36e510687a90"
+        },
+        "tensor-00003-of-00010.safetensors": {
+          "bytes": 8590416936,
+          "sha256": "82d67c45a4a831e7b691ae4509b9cff3237cb9eb092ebd8fa71ba45f72afd8cc"
+        },
+        "tensor-00004-of-00010.safetensors": {
+          "bytes": 8591271368,
+          "sha256": "164c96f2f4326094210f815b59d70c618a234b502915873530f366ef76e94438"
+        },
+        "tensor-00005-of-00010.safetensors": {
+          "bytes": 8592508096,
+          "sha256": "7845ca0490d30b5c735382e2c542a5cf7c168ed60f751d10d7bf1ab5b1fcbf3c"
+        },
+        "tensor-00006-of-00010.safetensors": {
+          "bytes": 8484346648,
+          "sha256": "ea74f7c340c668b753e67dbbb863e16586e57df9aee361ca7fe73e702a5482e1"
+        },
+        "tensor-00007-of-00010.safetensors": {
+          "bytes": 8591859776,
+          "sha256": "21e4168aab8bd734f6af8d0670572ed0e7e87c3fce7e2171fd9951a3ee7d882c"
+        },
+        "tensor-00008-of-00010.safetensors": {
+          "bytes": 8587150080,
+          "sha256": "64ba02f94f36a5681cb93b0f9bfde45ded1528dad3405e6241067e7e9b1838ad"
+        },
+        "tensor-00009-of-00010.safetensors": {
+          "bytes": 3120378936,
+          "sha256": "112c99adb8ad37bed3739e3f13763ce947a4cd1799fdc5eabbb95147d81404d3"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "profile": "full",
+  "scope": "reasoning",
+  "reasoning": {
+    "tasks": ["mmlu", "math500", "gpqa_diamond", "aime24"]
+  }
+}

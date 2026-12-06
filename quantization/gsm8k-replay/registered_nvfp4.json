@@ -1,0 +1,18 @@
+{
+  "repo_id": "nm-testing/DeepSeek-R1-Distill-Qwen-32B-NVFP4",
+  "revision": "df352b5db7612ac35b6e6a0c4ceafff5608befd6",
+  "files": {
+    "config.json": "8ff66b12c516663b1f955d6d8c26704e9777234c8c3b63609b624045996556e7",
+    "generation_config.json": "8afb317f262658749c05ee969a3526407841776d95ce1b79ca6dc68e3375067a",
+    "model-00001-of-00005.safetensors": "e4c1014c66838fc6b6527a6c6d74399d3b1c1d501de317ce07ea1988622cf50e",
+    "model-00002-of-00005.safetensors": "2259b39795c94f6302bcdf8cedfafc43ef577f888f608d95e6e34501f484686f",
+    "model-00003-of-00005.safetensors": "6cc7b5aa2dd2273637d03da01615ec9fac1a1969b572994e167f42d84fc15d70",
+    "model-00004-of-00005.safetensors": "e66413fc0149bf47261af83a00221083e5536290b9e2b257f1b5362ba237141f",
+    "model-00005-of-00005.safetensors": "99157cba96f5577db4cee48c95f24a40bc3ff8b802ef63ec9a95da3624159a3e",
+    "model.safetensors.index.json": "86ac2bedc1c08219bb5ea38058fa1716f8877e180f43b59d9a7ec16fb29d9c74",
+    "special_tokens_map.json": "59cda48bbe8bab9d61ffb410e6e3c07b6d98bff73cee7c88ff8b51f95f21ab1c",
+    "tokenizer.json": "e20ddafc659ba90242154b55275402edeca0715e5dbb30f56815a4ce081f4893",
+    "tokenizer_config.json": "55edc67ee25d8e0d4b7a13036ee61cdb880b49db4398533cc6a29710d1790ade"
+  },
+  "scope": "Whole-file SHA256 matches the archived NV control used in the paper-linked GSM replay; no model weights included."
+}

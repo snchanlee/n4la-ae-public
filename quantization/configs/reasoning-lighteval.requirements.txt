@@ -1,0 +1,7 @@
+# Separate Python environment for GPQA-Diamond and AIME2024.
+# Keep this separate from math-verify0.9's latex2sympy requirement.
+# Prepare a CUDA/architecture-compatible PyTorch installation first.
+vllm==0.18.0
+transformers==4.57.6
+lighteval==0.13.0
+latex2sympy2_extended==1.0.6

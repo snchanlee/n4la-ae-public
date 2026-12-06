@@ -1,0 +1,14 @@
+[tool.black]
+line-length = 88
+target-version = ["py311"]
+include = '\.pyi?$'
+force-exclude = '/(runtime|runtime_legacy|runtime_paper)/'
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+include = ["n4la_ae/**/*.py", "tests/**/*.py", "tools/**/*.py", "run.py", "worker.py"]
+exclude = ["runtime", "runtime_legacy", "runtime_paper"]
+
+[tool.ruff.lint]
+select = ["F401", "F821", "I"]

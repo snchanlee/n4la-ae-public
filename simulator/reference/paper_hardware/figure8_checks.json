@@ -1,0 +1,118 @@
+{
+  "input": "simulator/inputs/hardware/final_ppa_5bucket_fraction.csv",
+  "input_sha256": "29943b93d111835bef0810df9d4f797c898a58a18d76ff7f85f7b11905e74d1a",
+  "frequency_hz": 500000000,
+  "lane_products_per_cycle": 1024,
+  "peak_tops_per_core": 1.024,
+  "matched_printed_precision": 12,
+  "checks": [
+    {
+      "metric": "N4LA compute area",
+      "recalculated": 0.091792830709,
+      "paper": 0.0918,
+      "unit": "mm2",
+      "difference": -7.169291000003186e-06,
+      "relative_error_percent": 0.0078096851851886554,
+      "matches_paper_rounding": true
+    },
+    {
+      "metric": "N4LA compute power",
+      "recalculated": 37.488645,
+      "paper": 37.5,
+      "unit": "mW",
+      "difference": -0.01135500000000178,
+      "relative_error_percent": 0.030280000000004748,
+      "matches_paper_rounding": true
+    },
+    {
+      "metric": "Area reduction vs Dense-Mul",
+      "recalculated": 39.301078416780335,
+      "paper": 39.3,
+      "unit": "%",
+      "difference": 0.0010784167803379319,
+      "relative_error_percent": 0.0027440630542949923,
+      "matches_paper_rounding": true
+    },
+    {
+      "metric": "Power reduction vs Dense-Mul",
+      "recalculated": 52.5587302450241,
+      "paper": 52.6,
+      "unit": "%",
+      "difference": -0.04126975497590024,
+      "relative_error_percent": 0.07845961022034266,
+      "matches_paper_rounding": true
+    },
+    {
+      "metric": "TOPS/mm2 ratio vs Dense-Mul",
+      "recalculated": 1.6474757276024685,
+      "paper": 1.65,
+      "unit": "ratio",
+      "difference": -0.0025242723975313908,
+      "relative_error_percent": 0.15298620591099338,
+      "matches_paper_rounding": true
+    },
+    {
+      "metric": "TOPS/W ratio vs Dense-Mul",
+      "recalculated": 2.107869382849127,
+      "paper": 2.11,
+      "unit": "ratio",
+      "difference": -0.0021306171508728156,
+      "relative_error_percent": 0.10097711615510975,
+      "matches_paper_rounding": true
+    },
+    {
+      "metric": "Area reduction vs Dense-SA",
+      "recalculated": 40.00598460586568,
+      "paper": 40.0,
+      "unit": "%",
+      "difference": 0.005984605865677395,
+      "relative_error_percent": 0.014961514664193487,
+      "matches_paper_rounding": true
+    },
+    {
+      "metric": "Power reduction vs Dense-SA",
+      "recalculated": 47.80279050603564,
+      "paper": 47.8,
+      "unit": "%",
+      "difference": 0.0027905060356445688,
+      "relative_error_percent": 0.005837878735658094,
+      "matches_paper_rounding": true
+    },
+    {
+      "metric": "TOPS/mm2 ratio vs Dense-SA",
+      "recalculated": 1.6668329223013982,
+      "paper": 1.67,
+      "unit": "ratio",
+      "difference": -0.0031670776986016946,
+      "relative_error_percent": 0.18964537117375418,
+      "matches_paper_rounding": true
+    },
+    {
+      "metric": "TOPS/W ratio vs Dense-SA",
+      "recalculated": 1.9158112276397294,
+      "paper": 1.92,
+      "unit": "ratio",
+      "difference": -0.004188772360270487,
+      "relative_error_percent": 0.21816522709742123,
+      "matches_paper_rounding": true
+    },
+    {
+      "metric": "TOPS/mm2 ratio vs M2XFP",
+      "recalculated": 2.3018771977611876,
+      "paper": 2.3,
+      "unit": "ratio",
+      "difference": 0.0018771977611877766,
+      "relative_error_percent": 0.08161729396468595,
+      "matches_paper_rounding": true
+    },
+    {
+      "metric": "TOPS/W ratio vs M2XFP",
+      "recalculated": 1.8228051453980267,
+      "paper": 1.82,
+      "unit": "ratio",
+      "difference": 0.002805145398026676,
+      "relative_error_percent": 0.15412886802344372,
+      "matches_paper_rounding": true
+    }
+  ]
+}

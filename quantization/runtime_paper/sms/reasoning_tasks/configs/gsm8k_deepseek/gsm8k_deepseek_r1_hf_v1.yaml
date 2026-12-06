@@ -1,0 +1,29 @@
+task: gsm8k_deepseek_r1_hf_v1
+dataset_path: openai/gsm8k
+dataset_name: main
+output_type: generate_until
+training_split: train
+test_split: test
+doc_to_text: |-
+  {{question}}
+
+  Please reason step by step, and put your final answer within \boxed{}.
+doc_to_target: "{{answer}}"
+process_results: !function utils.process_gsm8k_boxed_results
+metric_list:
+  - metric: exact_match
+    aggregation: mean
+    higher_is_better: true
+generation_kwargs:
+  max_gen_toks: 32768
+  do_sample: true
+  temperature: 0.6
+  top_p: 0.95
+  until:
+    - "</s>"
+    - "<|im_end|>"
+    - "<|eot_id|>"
+repeats: 1
+num_fewshot: 0
+metadata:
+  version: deepseek_r1_hf_v1

@@ -1,0 +1,34 @@
+{
+  "microscopiq": {
+    "url": "https://github.com/gt-synergy-lab/MicroScopiQ-LLM-Quantization",
+    "license": "MIT",
+    "code_identity": "Upstream commit unverified"
+  },
+  "m2xfp": {
+    "url": "https://github.com/SJTU-ReArch-Group/M2XFP_ASPLOS26",
+    "license_url": "https://raw.githubusercontent.com/SJTU-ReArch-Group/M2XFP_ASPLOS26/main/LICENSE",
+    "license_sha256": "b39e2775bfad8e5f8a35caaf858c728305a7f2c7a34271773f3e83a5f159a901",
+    "code_identity": "Recovered run-used source hashes, not silently replaced with current upstream code"
+  },
+  "apache_2_0": {
+    "license": "Apache-2.0",
+    "license_file": "Apache-2.0-LICENSE.txt",
+    "license_url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "scope": "M2XFP runtime reasoning.py carries the Hugging Face Apache-2.0 header."
+  },
+  "microsoft_microxcaling": {
+    "license": "MIT",
+    "license_file": "Microsoft-MicroXcaling-LICENSE.txt",
+    "license_url": "https://raw.githubusercontent.com/microsoft/microxcaling/main/LICENSE",
+    "license_sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "scope": "Files under MicroScopiQ number_system/mx retain Microsoft notices."
+  },
+  "quantized_reasoning_models": {
+    "license": "MIT",
+    "license_file": "Quantized-Reasoning-Models-LICENSE.txt",
+    "license_url": "https://raw.githubusercontent.com/ruikangliu/Quantized-Reasoning-Models/main/LICENSE",
+    "license_sha256": "5d08e7234cb56095f50a3a7ac7bcc5698870ef6aedffb16a6c79f8d412fa2864",
+    "scope": "Acknowledged adaptation upstream of M2XFP reasoning.py."
+  }
+}

@@ -1,0 +1,30 @@
+task: math500_deepseek_r1_hf_v1_shard_1
+dataset_path: HuggingFaceH4/MATH-500
+dataset_name: default
+output_type: generate_until
+training_split: null
+test_split: test
+process_docs: !function utils.shard_1
+doc_to_text: |-
+  {{problem}}
+
+  Please reason step by step, and put your final answer within \boxed{}.
+doc_to_target: "{{solution}}"
+process_results: !function utils.process_math500_results
+metric_list:
+  - metric: math_verify
+    aggregation: mean
+    higher_is_better: true
+generation_kwargs:
+  max_gen_toks: 32768
+  do_sample: true
+  temperature: 0.6
+  top_p: 0.95
+  until:
+    - "</s>"
+    - "<|im_end|>"
+    - "<|eot_id|>"
+repeats: 4
+num_fewshot: 0
+metadata:
+  version: deepseek_r1_hf_v1_shard_1

@@ -1,0 +1,217 @@
+{
+  "rows": 216,
+  "fresh_physical_points": 180,
+  "matched_printed_precision": 13,
+  "scenario": {
+    "input_tokens": 4096,
+    "output_tokens": 1024,
+    "batches": [
+      1,
+      4,
+      16,
+      64,
+      256
+    ],
+    "models": [
+      "Qwen3-8B",
+      "Qwen3.5-35B-A3B",
+      "Qwen3.5-122B-A10B",
+      "Nemotron-Nano-9B",
+      "Nemotron-3-30B-A3B",
+      "Nemotron-3-120B-A12B"
+    ],
+    "designs": [
+      "Dense-Mul",
+      "Dense-SA",
+      "N4LA-1:4"
+    ],
+    "bandwidths_gbs": [
+      200,
+      400,
+      614.4,
+      800,
+      1000,
+      1638,
+      2000,
+      3276,
+      4000,
+      4915.2,
+      6000,
+      6553.6,
+      8000,
+      9830.4,
+      10000
+    ],
+    "headline_bandwidth_gbs": 6553.6,
+    "capacity_gib": 192,
+    "capacity_gb": 206.158430208,
+    "dram_pj_bit": 4,
+    "kv_bits": 16,
+    "kv_scale_bytes_per_head": 0,
+    "attention_precision": "BF16/FP32",
+    "attention_tops": 32.768,
+    "iso_tp_cores": 256,
+    "bandwidth_scope": "aggregate card read+write payload GB/s; not per-stack",
+    "hbm3_stacks": 8,
+    "capacity_gib_per_stack": 24,
+    "pin_gbps": 6.4,
+    "peak_bandwidth_derivation": "8 * 6.4 Gb/s * 1024 pins / 8 = 6553.6 GB/s",
+    "timing_policy": {
+      "buffer_slots": 2,
+      "calibration": "10% is a user-selected assumption; q, outstanding requests and DMA setup are assumed. HBM200ns is a sensitivity anchor consistent in scale with the saved H100 incremental load latency, not ASIC calibration.",
+      "dma_setup_cycles": 8,
+      "formula": "F=max(C,L2,H), or max(C,L2+H) for the conservative mode; D=(C+L2+H-F)/waves; T=F+D+0.1*(C+L2+H-F-D)+startup. Tile partition is reoptimized.",
+      "hbm_first_byte_ns": 200,
+      "linear_unhidden_fraction": 0.1,
+      "merge_l2_reads": true,
+      "outstanding_per_core": 4,
+      "policy_id": "loss10_capacity_tiled_v1_20261002",
+      "requests_per_core_cycle": 2,
+      "scope": "The 10% unhidden fraction applies to linear operators only, consistent with finite_overlap_study. FP8 attention and KV retain the common existing overlap rule.",
+      "state_model": "Pinned per-family recurrent tensor shapes plus convolution history; Mamba BF16, Qwen recurrent FP32",
+      "status": "user_selected_analytical_assumption",
+      "traffic_contract": "capacity_tiled_v1"
+    },
+    "l2_temperature_k": 300,
+    "quantizer_area_mm2": 0.004411386,
+    "quantizer_proxy_mw": 0.0503,
+    "limitations": [
+      "HBM3 bandwidths are payload scenario inputs, not measured sustained rates.",
+      "4 pJ/accessed bit is a fixed proxy; not measured HBM3 card power.",
+      "No HBM-stack/controller idle power; extra stack leakage is uncharacterized.",
+      "192 GiB covers weight+KV+recurrent-state; host/workspace fragmentation not measured.",
+      "All three compared core areas include the standalone BFP8 output quantizer.",
+      "Primary quantizer dynamic uses archived 0.0503 mW window-mean proxy, scaled with scheduled active-core cycles; no new activity calibration.",
+      "Separate quantizer leakage and conversion stalls are not characterized.",
+      "BF16 dot PPA is pre-layout synthesis extrapolation; softmax/scan retain common proxies.",
+      "No continuous batching, multi-card communication, or host overhead."
+    ],
+    "iso_area_cores": {
+      "Dense-Mul": 256,
+      "Dense-SA": 254,
+      "N4LA-1:4": 332
+    },
+    "core_area_budget_mm2": 65.307476992,
+    "local_sram_bytes": 52032,
+    "l2_bytes": 16777216
+  },
+  "checks": [
+    {
+      "metric": "prefill B=1 energy reduction vs Dense-Mul",
+      "recalculated": 20.537658477476672,
+      "paper": 20.5,
+      "unit": "%",
+      "difference": 0.03765847747667195,
+      "relative_error_percent": 0.18369989013010707,
+      "matches_paper_rounding": true
+    },
+    {
+      "metric": "prefill B=16 energy reduction vs Dense-Mul",
+      "recalculated": 23.021661009200557,
+      "paper": 23.0,
+      "unit": "%",
+      "difference": 0.02166100920055669,
+      "relative_error_percent": 0.09417830087198562,
+      "matches_paper_rounding": true
+    },
+    {
+      "metric": "prefill B=256 energy reduction vs Dense-Mul",
+      "recalculated": 23.07652784397387,
+      "paper": 23.1,
+      "unit": "%",
+      "difference": -0.02347215602613062,
+      "relative_error_percent": 0.1016110650481845,
+      "matches_paper_rounding": true
+    },
+    {
+      "metric": "decode B=1 energy reduction vs Dense-Mul",
+      "recalculated": 2.479787628845742,
+      "paper": 2.5,
+      "unit": "%",
+      "difference": -0.02021237115425789,
+      "relative_error_percent": 0.8084948461703156,
+      "matches_paper_rounding": true
+    },
+    {
+      "metric": "decode B=16 energy reduction vs Dense-Mul",
+      "recalculated": 2.5810871440385963,
+      "paper": 2.6,
+      "unit": "%",
+      "difference": -0.018912855961403796,
+      "relative_error_percent": 0.727417536977069,
+      "matches_paper_rounding": true
+    },
+    {
+      "metric": "decode B=256 energy reduction vs Dense-Mul",
+      "recalculated": 4.498948305196848,
+      "paper": 4.5,
+      "unit": "%",
+      "difference": -0.0010516948031522588,
+      "relative_error_percent": 0.023370995625605753,
+      "matches_paper_rounding": true
+    },
+    {
+      "metric": "prefill B=1 throughput gain vs Dense-Mul",
+      "recalculated": 22.193731998517443,
+      "paper": 22.2,
+      "unit": "%",
+      "difference": -0.006268001482556684,
+      "relative_error_percent": 0.028234240912417496,
+      "matches_paper_rounding": true
+    },
+    {
+      "metric": "prefill B=16 throughput gain vs Dense-Mul",
+      "recalculated": 22.08862587146445,
+      "paper": 22.1,
+      "unit": "%",
+      "difference": -0.011374128535550199,
+      "relative_error_percent": 0.051466644957240716,
+      "matches_paper_rounding": true
+    },
+    {
+      "metric": "prefill B=256 throughput gain vs Dense-Mul",
+      "recalculated": 22.62368272331652,
+      "paper": 22.6,
+      "unit": "%",
+      "difference": 0.02368272331651866,
+      "relative_error_percent": 0.10479081113503831,
+      "matches_paper_rounding": true
+    },
+    {
+      "metric": "decode B=1 throughput gain vs Dense-Mul",
+      "recalculated": 0.6869758437978879,
+      "paper": 0.7,
+      "unit": "%",
+      "difference": -0.013024156202112058,
+      "relative_error_percent": 1.8605937431588655,
+      "matches_paper_rounding": true
+    },
+    {
+      "metric": "decode B=16 throughput gain vs Dense-Mul",
+      "recalculated": 0.5998781491620697,
+      "paper": 0.6,
+      "unit": "%",
+      "difference": -0.00012185083793025964,
+      "relative_error_percent": 0.020308472988376607,
+      "matches_paper_rounding": true
+    },
+    {
+      "metric": "decode B=256 throughput gain vs Dense-Mul",
+      "recalculated": 8.07425266518087,
+      "paper": 8.1,
+      "unit": "%",
+      "difference": -0.02574733481912972,
+      "relative_error_percent": 0.31786833110036694,
+      "matches_paper_rounding": true
+    },
+    {
+      "metric": "prefill B=16 energy reduction vs Dense-SA",
+      "recalculated": 19.322242044226556,
+      "paper": 19.3,
+      "unit": "%",
+      "difference": 0.02224204422655518,
+      "relative_error_percent": 0.11524375246919782,
+      "matches_paper_rounding": true
+    }
+  ]
+}
